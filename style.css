@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #4070f4;
+}
+
+.wrapper {
+    position: fixed;
+    bottom: 50px;
+    right: -370px;
+    max-width: 345px;
+    width: 100%;
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px 25px 22px;
+    transition: right 0.3s ease;
+}
+.show{
+    right: 20px;
+}
+
+.cookies-header {
+    display: flex;
+    align-items: center;
+    column-gap: 15px;
+}
+
+.cookies-icon {
+    color: #4070f4;
+    font-size: 32px;
+}
+
+.cookies-h2 {
+    color: #4070f4;
+    font-weight: 500;
+}
+
+.cookies-p {
+    color: #333;
+    font-size: 16px;
+}
+
+.cookies-a {
+    color: #4070f4;
+    text-decoration: none;
+}
+
+.cookies-a:hover {
+    text-decoration: underline;
+}
+
+.data {
+    margin-top: 16px;
+}
+
+.cookies-buttons {
+    margin-top: 16px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cookies-button {
+    width: calc(100% / 2 - 10px);
+    border: none;
+    color: white;
+    padding: 8px 0;
+    border-radius: 4px;
+    background: #4070f4;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.cookies-button:hover{
+    background-color: #034bf1;
+}
